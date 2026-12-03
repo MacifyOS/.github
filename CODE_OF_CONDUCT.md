@@ -10,7 +10,7 @@ insult or exclude anyone.
 ## Reporting
 
 Report unacceptable behavior privately to the maintainers through
-[GitHub's private contact form for the organization](https://github.com/MacifyOS) or by opening a
+[GitHub's private contact form for the organization](https://github.com/UbuntuTools) or by opening a
 confidential security advisory in the affected repository. Reports are handled confidentially and
 answered within seven days.
 
