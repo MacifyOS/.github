@@ -1,0 +1,14 @@
+type: bug	d73a4a	Something does not work
+type: story	1d76db	User-facing feature written as a user story
+type: epic	5319e7	Group of related stories
+type: refactor	c5def5	Internal change without new behavior
+type: docs	0075ca	Documentation
+type: build	bfdadc	Packaging, ISO build or dependencies
+type: ci	ededed	GitHub Actions and automation
+priority: high	b60205	Needed for the next release
+priority: medium	fbca04	Planned for a later release
+priority: low	0e8a16	Nice to have
+status: triage	f9d0c4	Needs review by a maintainer
+status: blocked	000000	Waiting on something else
+good first issue	7057ff	Good for newcomers
+security	ee0701	Security-related change
