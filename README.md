@@ -1,6 +1,6 @@
 # MacifyOS/.github
 
-Default community health files and the organization profile for [Macify OS](https://github.com/MacifyOS).
+Default community health files and the organization profile for [Ubuntu Tools](https://github.com/MacifyOS).
 
 ## Contents
 

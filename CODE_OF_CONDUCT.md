@@ -1,6 +1,6 @@
 # Code of Conduct
 
-Macify OS adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)
+Ubuntu Tools adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)
 as its code of conduct, in all repositories, issues, pull requests, discussions and any other
 project space.
 

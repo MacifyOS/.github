@@ -33,7 +33,7 @@ body:
     attributes:
       label: Priority
       options:
-        - "High — first ISO"
+        - "High — next release"
         - "Medium — next releases"
         - "Low — someday"
     validations:
