@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Apply the organization's standard labels (labels.tsv) to one or more repositories.
-# Usage: scripts/sync-labels.sh MacifyOS/macify [MacifyOS/dictado ...]
+# Usage: scripts/sync-labels.sh UbuntuTools/macify [UbuntuTools/dictado ...]
 set -euo pipefail
 
 labels_file="$(dirname "$0")/../labels.tsv"

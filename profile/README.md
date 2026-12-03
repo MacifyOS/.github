@@ -10,14 +10,14 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/MacifyOS/macify"><img src="images/card-macify.png" alt="Macify: menu bar, dock, Live Activities and Control Center for GNOME, in one click"></a></td>
-    <td width="50%"><a href="https://github.com/MacifyOS/dictado"><img src="images/card-dictado.png" alt="Dictado: speak and it types, with Whisper running on your computer"></a></td>
+    <td width="50%"><a href="https://github.com/UbuntuTools/macify"><img src="images/card-macify.png" alt="Macify: menu bar, dock, Live Activities and Control Center for GNOME, in one click"></a></td>
+    <td width="50%"><a href="https://github.com/UbuntuTools/dictado"><img src="images/card-dictado.png" alt="Dictado: speak and it types, with Whisper running on your computer"></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://macifyos.github.io/macify/"><b>Get Macify</b></a> &nbsp;·&nbsp;
-  <a href="https://macifyos.github.io/dictado/"><b>Get Dictado</b></a>
+  <a href="https://ubuntutools.github.io/macify/"><b>Get Macify</b></a> &nbsp;·&nbsp;
+  <a href="https://ubuntutools.github.io/dictado/"><b>Get Dictado</b></a>
 </p>
 
 <br>
@@ -30,8 +30,8 @@
 | **Open** | Open source, with open fonts: Inter and JetBrains Mono. |
 
 <sub>
-  <a href="https://github.com/MacifyOS/.github/blob/main/CONTRIBUTING.md">Contributing</a> ·
-  <a href="https://github.com/MacifyOS/.github/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a> ·
-  <a href="https://github.com/MacifyOS/.github/blob/main/SECURITY.md">Security</a> ·
+  <a href="https://github.com/UbuntuTools/.github/blob/main/CONTRIBUTING.md">Contributing</a> ·
+  <a href="https://github.com/UbuntuTools/.github/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a> ·
+  <a href="https://github.com/UbuntuTools/.github/blob/main/SECURITY.md">Security</a> ·
   Not affiliated with Apple or Canonical.
 </sub>
