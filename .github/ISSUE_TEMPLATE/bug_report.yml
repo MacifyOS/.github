@@ -30,7 +30,7 @@ body:
     id: version
     attributes:
       label: Version
-      placeholder: "e.g. Macify 0.25.0 / Dictado 0.3.0 / Macify OS 0.1"
+      placeholder: "e.g. Macify 0.26.0 / Dictado 0.4.0"
     validations:
       required: true
   - type: input

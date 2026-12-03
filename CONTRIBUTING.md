@@ -1,4 +1,4 @@
-# Contributing to Macify OS
+# Contributing to Ubuntu Tools
 
 Thanks for helping. This guide applies to every repository in the organization unless a
 repository has its own `CONTRIBUTING.md`.
@@ -16,7 +16,7 @@ repository has its own `CONTRIBUTING.md`.
    | `refactor/` | Code change with no behavior change |
    | `docs/` | Documentation only |
    | `test/` | Tests only |
-   | `build/` | Packaging, ISO build, dependencies |
+   | `build/` | Packaging, dependencies |
    | `ci/` | GitHub Actions |
    | `chore/` | Maintenance |
 

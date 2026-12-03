@@ -2,8 +2,7 @@
 
 ## Supported versions
 
-Only the latest release of each project receives security fixes. Macify OS images follow the
-support window of the Ubuntu LTS they are based on.
+Only the latest release of each project receives security fixes.
 
 ## Reporting a vulnerability
 
@@ -19,6 +18,6 @@ you, unless you prefer to stay anonymous.
 
 ## Scope
 
-In scope: code, packages, install scripts and ISO images published by this organization.
+In scope: code, packages and install scripts published by this organization.
 Out of scope: vulnerabilities in Ubuntu, GNOME or other upstream projects — please report those
 upstream (we are happy to help).
