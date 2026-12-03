@@ -1,0 +1,40 @@
+name: User story
+description: A feature described from the user's point of view
+title: "feat: "
+labels: ["type: story", "status: triage"]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: Story
+      value: |
+        As a …
+        I want …
+        so that …
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Testable conditions, ideally Given / When / Then.
+      value: |
+        - [ ] Given … when … then …
+        - [ ] Given … when … then …
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Design ideas, Linux building blocks, mock-ups, out-of-scope items.
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - "High — first ISO"
+        - "Medium — next releases"
+        - "Low — someday"
+    validations:
+      required: true
